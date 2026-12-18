@@ -1,0 +1,9 @@
+# Query: developed
+# ContextLines: 1
+
+1 result - 1 file
+
+templates\index.html:
+  22  <p class="ml">Model on built-in dataset: accuracy <b id="mA">-</b> · precision <b id="mP">-</b> · recall <b id="mR">-</b> · F1 <b id="mF">-</b><br>Stack: Python · Flask · Scikit-learn · HTML · CSS · JavaScript · SQLite</p></section></main>
+  23: <footer id="team"><small>WEBSITE DEVELOPED BY</small><div class="team"><span>Ananya Shirur</span><span></span><span></span><span></span></div><small>ScamShield AI ·  ·  &amp; </small></footer>
+  24  <script src="{{ url_for('static', filename='js/script.js') }}"></script></body></html>
